@@ -1,0 +1,4 @@
+discount_band,line_items,avg_units_per_line,discount_given,net_revenue
+0%,1061,1.32,0.0,3344702.0
+5-10%,746,1.33,174306.6,2216702.4
+15-20%,689,1.27,382277.2,1804045.8
